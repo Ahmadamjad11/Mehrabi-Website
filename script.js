@@ -42,6 +42,25 @@
     play.classList.remove("hidden");
   }
 
+  // Keep the website download details synchronized with the app's update checker.
+  fetch("./update.json", { cache: "no-store" })
+    .then((response) => {
+      if (!response.ok) throw new Error("Update metadata unavailable");
+      return response.json();
+    })
+    .then((release) => {
+      if (typeof release.latestVersion === "string") {
+        version.textContent = `Android · ${release.latestVersion}${release.apkSize ? " · " + release.apkSize : ""}`;
+      }
+      if (typeof release.apkUrl === "string" && release.apkUrl.startsWith("https://")) {
+        ["apkButton", "bottomApkButton"].forEach((id) => {
+          const button = document.getElementById(id);
+          button.href = release.apkUrl;
+        });
+      }
+    })
+    .catch(() => undefined);
+
   // AdSense integration: only enable after site approval and adding real publisher/slot IDs.
   if (cfg.adsenseClient && cfg.adsenseSlots && cfg.adsenseSlots.top && cfg.adsenseSlots.bottom) {
     const script = document.createElement("script");
