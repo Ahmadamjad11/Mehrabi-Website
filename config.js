@@ -7,7 +7,7 @@ window.MEHRABI_CONFIG = {
   version: "1.0.15",
   apkSize: "73.3 MB",
   privacyUrl: "https://mehrabi-website.onrender.com/privacy.html",
-  contactUrl: "mailto:mehrabi.app@gmail.com",
+  contactUrl: "mailto:ahmadtoubeh4512@gmail.com",
   googlePlayUrl: "",
   adsenseClient: "",
   adsenseSlots: {
