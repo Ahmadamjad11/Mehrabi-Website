@@ -4,13 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b2035">
-  <meta name="description" content="محرابي — رفيقك في طريق الخير. اكتشف المساجد والمصليات، واعرف اتجاه القبلة بسهولة.">
+  <meta name="description" content="محرابي — رفيقك في طريق الخير. اكتشف المساجد والمصليات، واعرف اتجاه القبلة ومواقيت الصلاة، واقرأ أدلة عملية نافعة.">
+  <link rel="canonical" href="https://mehrabi-website.onrender.com/">
   <title>محرابي | الموقع الرسمي</title>
-  <link rel="icon" href="https://raw.githubusercontent.com/Ahmadamjad11/Mehrabi/main/assets/images/icon.png" type="image/svg+xml">
+  <link rel="icon" href="https://raw.githubusercontent.com/Ahmadamjad11/Mehrabi/main/assets/images/icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3854975250525461" crossorigin="anonymous"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3854975250525461" crossorigin="anonymous"></script>
   <script src="config.js"></script>
   <script defer src="script.js"></script>
@@ -23,6 +25,7 @@
     </a>
     <nav class="nav">
       <a href="#features" data-ar="المميزات" data-en="Features">المميزات</a>
+      <a href="articles/" data-ar="المقالات" data-en="Articles">المقالات</a>
       <a href="#about" data-ar="عن محرابي" data-en="About">عن محرابي</a>
       <a href="#download" data-ar="التحميل" data-en="Download">التحميل</a>
     </nav>
@@ -69,6 +72,18 @@
       </div>
     </section>
 
+
+    <section class="section articles-preview" id="articles">
+      <div class="section-heading"><span class="section-kicker" data-ar="معرفة نافعة" data-en="USEFUL KNOWLEDGE">معرفة نافعة</span><h2 data-ar="اقرأ من <em>مقالات محرابي</em>" data-en="Read <em>Mehrabi articles</em>">اقرأ من <em>مقالات محرابي</em></h2><p data-ar="أدلة عملية عن القبلة ومواقيت الصلاة وآداب المسجد والوصول إلى أماكن الصلاة." data-en="Practical guides about the Qibla, prayer times, mosque etiquette and finding prayer places.">أدلة عملية عن القبلة ومواقيت الصلاة وآداب المسجد والوصول إلى أماكن الصلاة.</p></div>
+      <div class="article-preview-grid">
+        <a class="article-preview-card" href="articles/qibla-direction-guide.html"><span>دليل عملي</span><h3>كيف تحدد اتجاه القبلة بدقة؟</h3><p>تعرف على استخدام البوصلة والهاتف وأسباب اختلاف القراءات.</p><b>اقرأ المقال ←</b></a>
+        <a class="article-preview-card" href="articles/prayer-times-explained.html"><span>معرفة الصلاة</span><h3>كيف تُحسب مواقيت الصلاة؟</h3><p>شرح مبسط للفجر والشروق والعصر والعوامل المؤثرة في الحساب.</p><b>اقرأ المقال ←</b></a>
+        <a class="article-preview-card" href="articles/mosque-etiquette.html"><span>آداب المسجد</span><h3>آداب زيارة المسجد</h3><p>خطوات بسيطة لاحترام المكان ومراعاة راحة المصلين.</p><b>اقرأ المقال ←</b></a>
+        <a class="article-preview-card" href="articles/finding-nearby-mosque.html"><span>خدمات المجتمع</span><h3>كيف تختار مسجداً قريباً منك؟</h3><p>استخدم الخرائط وتحقق من تفاصيل المكان قبل الانطلاق.</p><b>اقرأ المقال ←</b></a>
+      </div>
+      <p class="all-articles"><a href="articles/" data-ar="عرض جميع المقالات" data-en="View all articles">عرض جميع المقالات</a></p>
+    </section>
+
     <section class="download-panel">
       <div><span class="section-kicker" data-ar="ابدأ الآن" data-en="GET STARTED">ابدأ الآن</span><h2 data-ar="محرابي أقرب إليك" data-en="Mehrabi is closer than ever">محرابي أقرب إليك</h2><p data-ar="حمّل التطبيق وابدأ رحلتك." data-en="Download the app and get started.">حمّل التطبيق وابدأ رحلتك.</p></div>
       <a class="download-button light" id="bottomApkButton" href="#" target="_blank" rel="noopener"><span class="download-icon">↓</span><span><strong data-ar="تحميل التطبيق" data-en="Download app">تحميل التطبيق</strong><small>Android APK</small></span></a>
@@ -77,7 +92,7 @@
 
   <footer class="footer">
     <a class="brand footer-brand" href="#"><img src="https://raw.githubusercontent.com/Ahmadamjad11/Mehrabi/main/assets/images/icon.png" alt="" class="brand-mark"><span class="brand-name">محرابي</span></a>
-    <div class="footer-links"><a id="privacyLink" href="#" data-ar="سياسة الخصوصية" data-en="Privacy policy">سياسة الخصوصية</a><a id="contactLink" href="#" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a><a id="playLink" class="hidden" href="#" target="_blank" rel="noopener">Google Play</a></div>
+    <div class="footer-links"><a href="articles/" data-ar="المقالات" data-en="Articles">المقالات</a><a id="privacyLink" href="#" data-ar="سياسة الخصوصية" data-en="Privacy policy">سياسة الخصوصية</a><a id="contactLink" href="#" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a><a id="playLink" class="hidden" href="#" target="_blank" rel="noopener">Google Play</a></div>
     <p>© <span id="year"></span> Mehrabi. <span data-ar="جميع الحقوق محفوظة." data-en="All rights reserved.">جميع الحقوق محفوظة.</span></p>
   </footer>
 
